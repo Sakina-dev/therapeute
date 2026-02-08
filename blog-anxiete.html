@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprendre et apprivoiser l'anxiété | Mini-guide - Nadia Thérapeute</title>
+    <meta name="description" content="Mini-guide pour transformer votre rapport à l'anxiété. Comprendre, écouter et faire de l'anxiété une alliée. Par Nadia, thérapeute à Belfort.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* --- Blog éditorial (charte Nadia) --- */
+        :root {
+            --blog-bg: #FDF7F5;
+            --blog-primary: #8E4A5D;
+            --blog-text: #3E2F2F;
+        }
+        
+        .blog-page { background-color: var(--blog-bg); }
+        
+        .blog-hero {
+            position: relative;
+            padding: 140px 5% 80px;
+            text-align: center;
+            overflow: hidden;
+        }
+        .blog-hero::before {
+            content: "";
+            position: absolute;
+            top: -30%;
+            left: -20%;
+            width: 80%;
+            height: 120%;
+            background: radial-gradient(ellipse at center, rgba(142, 74, 93, 0.08) 0%, transparent 65%);
+            pointer-events: none;
+        }
+        .blog-hero::after {
+            content: "";
+            position: absolute;
+            bottom: -20%;
+            right: -15%;
+            width: 60%;
+            height: 80%;
+            background: radial-gradient(ellipse at center, rgba(142, 74, 93, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .blog-hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            color: var(--blog-primary);
+            max-width: 720px;
+            margin: 0 auto 20px;
+            line-height: 1.2;
+            position: relative;
+            z-index: 1;
+        }
+        .blog-hero .blog-subtitle {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 300;
+            color: var(--blog-text);
+            max-width: 560px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .blog-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 5% 80px;
+            position: relative;
+            z-index: 1;
+        }
+        .blog-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.6rem, 3vw, 2rem);
+            font-weight: 600;
+            color: var(--blog-primary);
+            margin-top: 3rem;
+            margin-bottom: 1.25rem;
+        }
+        .blog-content h2:first-of-type { margin-top: 0; }
+        .blog-content p {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 300;
+            color: var(--blog-text);
+            line-height: 1.75;
+            margin-bottom: 1.25rem;
+        }
+        
+        .blog-tips {
+            margin-top: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .blog-tips h2 { margin-bottom: 1.5rem; }
+        .blog-tip-card {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            background: #FFF0EB;
+            padding: 24px 24px 24px 20px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(142, 74, 93, 0.08);
+            transition: box-shadow 0.25s ease;
+        }
+        .blog-tip-card:hover {
+            box-shadow: 0 8px 32px rgba(142, 74, 93, 0.1);
+        }
+        .blog-tip-icon {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            background: var(--blog-primary);
+            color: #fff;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+        .blog-tip-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--blog-primary);
+            margin-bottom: 6px;
+        }
+        .blog-tip-card p {
+            margin-bottom: 0;
+            font-size: 0.98rem;
+        }
+        
+        .blog-cta-box {
+            text-align: center;
+            background: linear-gradient(135deg, #FFF0EB 0%, rgba(255, 240, 235, 0.6) 100%);
+            padding: 48px 32px;
+            border-radius: 24px;
+            margin-top: 3.5rem;
+            border: 1px solid rgba(142, 74, 93, 0.12);
+        }
+        .blog-cta-box h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--blog-primary);
+            margin-bottom: 20px;
+        }
+        .blog-cta-box .btn-pill {
+            margin-top: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .blog-hero { padding: 120px 4% 60px; }
+            .blog-content { padding: 0 4% 60px; }
+            .blog-tip-card { flex-direction: column; gap: 14px; padding: 20px; }
+        }
+    </style>
+</head>
+<body class="blog-page">
+
+    <header class="site-header">
+        <div class="logo">Nadia</div>
+        <button type="button" class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="index.html#qui-suis-je">Qui suis-je ?</a>
+            <a href="accompagenement.html">Accompagnements</a>
+            <a href="tarif.html">Tarifs</a>
+            <a href="blog-anxiete.html" class="active">Blog</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn-pill btn-primary">Prendre RDV en ligne</a>
+    </header>
+
+    <article>
+        <header class="blog-hero">
+            <h1>Comprendre et apprivoiser l'anxiété</h1>
+            <p class="blog-subtitle">Mini-guide pour transformer votre rapport à l'anxiété.</p>
+        </header>
+
+        <div class="blog-content">
+            <h2>Comprendre l'anxiété</h2>
+            <p>L'anxiété n'est pas ton ennemie. Elle est une émotion, et comme toute émotion, elle a un rôle à jouer. En apprenant à la comprendre et à l'écouter, tu peux la rendre moins intense et retrouver le contrôle. Je ne suis pas là pour te promettre une solution magique qui supprimerait définitivement tes angoisses. Elles font partie de toi, et leur présence a une fonction : te protéger. L'objectif est d'apprendre à transformer ton rapport à l'anxiété. Plutôt que de la subir, tu peux en faire une alliée, un signal qui t'indique qu'il est temps de ralentir, de t'écouter et de prendre soin de toi.</p>
+
+            <h2>Écouter ce que ton anxiété te dit</h2>
+            <p>Elle essaie de te transmettre un message, mais elle peut parfois être si intense qu'il est difficile de la comprendre. Certaines pensées reflètent tes insécurités, tes peurs ou tes besoins non exprimés. Apprendre à les reconnaître te permet de mieux vivre avec elles. Ne pas les exprimer peut amener ton corps à les stocker : tensions, fatigue, maux divers… C'est pour cela qu'il est essentiel d'apprendre à accueillir ces émotions et à les écouter, plutôt que de les laisser s'accumuler.</p>
+
+            <section class="blog-tips">
+                <h2>Transformer l'anxiété en alliée</h2>
+                
+                <div class="blog-tip-card">
+                    <div class="blog-tip-icon"><i class="fa-regular fa-eye"></i></div>
+                    <div>
+                        <h3>Observer sans juger</h3>
+                        <p>Note tes émotions et pensées quand l'anxiété se manifeste. Identifier le moment, la situation et la sensation corporelle pour te permettre de prendre du recul.</p>
+                    </div>
+                </div>
+                <div class="blog-tip-card">
+                    <div class="blog-tip-icon"><i class="fa-solid fa-wind"></i></div>
+                    <div>
+                        <h3>Respirer et se recentrer</h3>
+                        <p>La respiration profonde aide à calmer le système nerveux. Inspire lentement, retiens quelques secondes, puis expire doucement. Répète plusieurs fois.</p>
+                    </div>
+                </div>
+                <div class="blog-tip-card">
+                    <div class="blog-tip-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <div>
+                        <h3>Accepter plutôt que combattre</h3>
+                        <p>Au lieu de chercher à supprimer l'anxiété, accueille-la comme un signal. Demande-toi : « Que cherche à me dire cette émotion ? »</p>
+                    </div>
+                </div>
+                <div class="blog-tip-card">
+                    <div class="blog-tip-icon"><i class="fa-regular fa-comment-dots"></i></div>
+                    <div>
+                        <h3>Exprimer ses besoins</h3>
+                        <p>Parler, écrire ou partager ses émotions permet de libérer ce qui est stocké dans le corps et l'esprit.</p>
+                    </div>
+                </div>
+                <div class="blog-tip-card">
+                    <div class="blog-tip-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <div>
+                        <h3>Mettre en place de petits rituels</h3>
+                        <p>Marche, méditation, moments de pause ou activités créatives : autant d'outils pour apaiser le mental et se reconnecter avec soi-même.</p>
+                    </div>
+                </div>
+            </section>
+
+            <h2>Conclusion</h2>
+            <p>Avec le temps et la pratique, tu apprendras à reconnaître les signaux de ton anxiété et à les transformer en guide pour mieux te comprendre et avancer sereinement.</p>
+
+            <div class="blog-cta-box">
+                <h3>Besoin d'aller plus loin ?</h3>
+                <p style="margin-bottom: 0;">Je vous accompagne à Belfort et en visio pour retrouver sérénité et confiance.</p>
+                <a href="contact.html" class="btn-pill btn-primary">Prendre rendez-vous</a>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Nadia Thérapeute</h3>
+                <p>12 Rue de la Paix, 90000 Belfort</p>
+                <a href="tel:+33384000000" class="footer-phone">03 84 00 00 00</a>
+                <p>Cabinet et consultations en visio. Prenez rendez-vous pour un appel découverte.</p>
+                <br>
+                <a href="contact.html" class="btn-pill btn-outline">Prendre RDV en ligne</a>
+            </div>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2693.3!2d6.8!3d47.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDfCsDM2JzAwLjAiTiA2wrA0OCcwMC4wIkU!5e0!3m2!1sfr!2sfr!4v1600000000000!5m2!1sfr!2sfr" loading="lazy"></iframe>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
